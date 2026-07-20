@@ -1,8 +1,8 @@
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 from typing import List, Optional
-
 from fastapi import FastAPI, Depends, HTTPException, BackgroundTasks, Query
+from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select
 
@@ -32,7 +32,15 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title=f"{settings.BUSINESS_NAME} Booking API", lifespan=lifespan)
-
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "https://booking-frontend-q2m118lvp-shauryas-projects-2528bfba.vercel.app",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 # ---------------------------------------------------------------------------
 # Health check
@@ -295,3 +303,4 @@ async def agent_query(
         message = message or "Sorry, I didn't understand that request."
 
     return AgentResponse(intent=intent, entities=entities, message=message, result=result)
+v
