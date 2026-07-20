@@ -35,7 +35,7 @@ app = FastAPI(title=f"{settings.BUSINESS_NAME} Booking API", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://booking-frontend-q8l39gnvk-shauryas-projects-2528bfba.vercel.app",
+        "https://booking-frontend-q6baqhblh-shauryas-projects-2528bfba.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
