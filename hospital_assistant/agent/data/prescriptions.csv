@@ -1,0 +1,11 @@
+Prescription ID,Patient ID,Doctor ID,Disease,Medicine,Date
+PR001,P001,D006,Hypertension,Amlodipine 5 mg,2026-07-14
+PR002,P002,D008,Allergy,Cetirizine 10 mg,2026-07-14
+PR003,P003,D006,Type 2 Diabetes,Metformin 500 mg,2026-07-13
+PR004,P004,D007,Iron Deficiency,Iron Folic Acid,2026-07-13
+PR005,P005,D001,Hypertension,Amlodipine 5 mg,2026-07-12
+PR006,P006,D006,Acidity,Omeprazole 20 mg,2026-07-12
+PR007,P007,D004,Pain & Inflammation,Ibuprofen 400 mg,2026-07-11
+PR008,P008,D005,Bacterial Infection,Amoxicillin 500 mg,2026-07-11
+PR009,P009,D002,Respiratory Infection,Azithromycin 500 mg,2026-07-10
+PR010,P010,D003,Fever,Paracetamol 500 mg,2026-07-10

@@ -1,0 +1,11 @@
+Patient ID,Name,Age,Gender,Phone,Pregnancy Status,Blood Group,Medical History
+P001,Aarav Sharma,32,Male,9876543210,N/A,B+,Hypertension
+P002,Priya Verma,28,Female,9876543211,Not Pregnant,O+,Asthma
+P003,Rohan Gupta,45,Male,9876543212,N/A,A+,Diabetes Type 2
+P004,Sneha Nair,30,Female,9876543213,Pregnant,AB+,Iron Deficiency
+P005,Vikram Singh,52,Male,9876543214,N/A,O-,Heart Disease
+P006,Neha Joshi,24,Female,9876543215,Not Pregnant,B-,Migraine
+P007,Karan Mehta,39,Male,9876543216,N/A,A-,No Significant History
+P008,Ananya Patel,35,Female,9876543217,Not Pregnant,O+,Thyroid Disorder
+P009,Rahul Das,60,Male,9876543218,N/A,AB-,Chronic Kidney Disease
+P010,Kavita Iyer,27,Female,9876543219,Pregnant,A+,Gestational Diabetes

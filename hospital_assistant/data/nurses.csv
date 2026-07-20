@@ -1,0 +1,11 @@
+Nurse ID,Name,Department,Shift,Availability
+N001,Anita Kumari,Cardiology,Morning,Available
+N002,Pooja Singh,Neurology,Evening,Busy
+N003,Riya Thomas,Pediatrics,Night,Available
+N004,Meena Patel,Orthopedics,Morning,Available
+N005,Kavya Nair,Dermatology,Evening,On Leave
+N006,Sunita Verma,General Medicine,Night,Available
+N007,Neha Gupta,Gynecology,Morning,Busy
+N008,Asha Das,ENT,Evening,Available
+N009,Priyanka Rao,Oncology,Night,Available
+N010,Snehal Joshi,Ophthalmology,Morning,Available

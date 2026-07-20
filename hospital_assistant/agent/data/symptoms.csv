@@ -1,0 +1,56 @@
+Symptoms_ID,Symptom
+S001,Fever
+S002,Cough
+S003,Headache
+S004,Chest Pain
+S005,Vomiting
+S006,Fatigue
+S007,Anxiety
+S008,Depression
+S009,Shortness of Breath
+S010,Sore Throat
+S011,Runny Nose
+S012,Nausea
+S013,Diarrhea
+S014,Constipation
+S015,Abdominal Pain
+S016,Back Pain
+S017,Joint Pain
+S018,Muscle Pain
+S019,Dizziness
+S020,Fainting
+S021,High Blood Pressure
+S022,Low Blood Pressure
+S023,Palpitations
+S024,Loss of Appetite
+S025,Weight Loss
+S026,Weight Gain
+S027,Insomnia
+S028,Skin Rash
+S029,Itching
+S030,Swelling
+S031,Ear Pain
+S032,Hearing Loss
+S033,Blurred Vision
+S034,Eye Redness
+S035,Burning Urination
+S036,Frequent Urination
+S037,Blood in Urine
+S038,Chills
+S039,Night Sweats
+S040,Memory Loss
+S041,Confusion
+S042,Tremors
+S043,Seizures
+S044,Sneezing
+S045,Nasal Congestion
+S046,Heartburn
+S047,Acid Reflux
+S048,Toothache
+S049,Bleeding Gums
+S050,Dry Mouth
+S051,Sneezing
+S052,Chest Tightness
+S053,Skin Rash
+S054,Red Eyes
+S055,Watery Eyes

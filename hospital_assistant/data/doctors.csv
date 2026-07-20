@@ -1,0 +1,11 @@
+Doctor ID,Name,Department,Specialization,Status,Next Available Slot,Slot Duration,Experience
+D001,Dr. Aditi Sharma,Cardiology,Interventional Cardiology,Available,2026-07-15 09:00,30 mins,12 years
+D002,Dr. Rahul Verma,Neurology,Stroke Specialist,Busy,2026-07-15 11:30,45 mins,15 years
+D003,Dr. Priya Nair,Pediatrics,Neonatology,Available,2026-07-15 10:00,20 mins,8 years
+D004,Dr. Arjun Mehta,Orthopedics,Joint Replacement,On Leave,2026-07-17 09:30,30 mins,18 years
+D005,Dr. Sneha Kapoor,Dermatology,Cosmetic Dermatology,Available,2026-07-15 13:00,25 mins,10 years
+D006,Dr. Vikram Singh,General Medicine,Internal Medicine,Busy,2026-07-15 16:00,20 mins,14 years
+D007,Dr. Neha Joshi,Gynecology,Obstetrics & Gynecology,Available,2026-07-15 14:30,30 mins,11 years
+D008,Dr. Rohan Das,ENT,Otolaryngology,Available,2026-07-15 12:00,15 mins,7 years
+D009,Dr. Kavita Iyer,Oncology,Medical Oncology,Busy,2026-07-16 09:00,40 mins,16 years
+D010,Dr. Aman Gupta,Ophthalmology,Cataract Surgery,Available,2026-07-15 15:00,20 mins,9 years

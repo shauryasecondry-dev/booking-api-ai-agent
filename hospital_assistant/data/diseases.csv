@@ -1,0 +1,21 @@
+Disease ID,Disease Name,Department,Symptoms,Severity
+DS001,Common Cold,General Medicine,Cough; Sore Throat; Runny Nose; Fever,Low
+DS002,Influenza,General Medicine,Fever; Cough; Fatigue; Headache,Medium
+DS003,Pneumonia,Pulmonology,Chest Pain; Cough; Fever; Shortness of Breath,High
+DS004,Migraine,Neurology,Headache; Nausea; Vomiting; Dizziness,Medium
+DS005,Hypertension,Cardiology,High Blood Pressure; Headache; Dizziness,Medium
+DS006,Type 2 Diabetes,Endocrinology,Frequent Urination; Weight Loss; Fatigue,High
+DS007,Asthma,Pulmonology,Shortness of Breath; Cough; Chest Tightness,High
+DS008,Gastritis,Gastroenterology,Abdominal Pain; Nausea; Vomiting,Medium
+DS009,Dermatitis,Dermatology,Skin Rash; Itching; Redness,Low
+DS010,Depression,Psychiatry,Depression; Fatigue; Loss of Appetite,High
+DS011,Allergy,General Medicine,Runny Nose; Sneezing; Skin Rash,Low
+DS012,Iron Deficiency Anemia,Hematology,Fatigue; Dizziness; Low Blood Pressure,Medium
+DS013,Sinusitis,ENT,Headache; Runny Nose; Sore Throat,Medium
+DS014,COVID-19,Infectious Disease,Fever; Cough; Fatigue; Shortness of Breath,High
+DS015,Urinary Tract Infection,Urology,Frequent Urination; Fever; Abdominal Pain,Medium
+DS016,Arthritis,Orthopedics,Joint Pain; Muscle Pain; Back Pain,Medium
+DS017,Food Poisoning,Gastroenterology,Vomiting; Diarrhea; Abdominal Pain,High
+DS018,Anxiety Disorder,Psychiatry,Anxiety; Palpitations; Dizziness,Medium
+DS019,Hypotension,Cardiology,Low Blood Pressure; Fainting; Dizziness,Medium
+DS020,Conjunctivitis,Ophthalmology,Red Eyes; Eye Irritation; Watery Eyes,Low

@@ -1,0 +1,11 @@
+Medicine ID,Medicine,Disease,Dosage,Frequency,Before/After Food,Duration,Side Effects
+M001,Paracetamol 500 mg,Influenza,1 tablet,3 times/day,After Food,5 days,Nausea
+M002,Amoxicillin 500 mg,Pneumonia,1 capsule,3 times/day,After Food,7 days,Diarrhea
+M003,Metformin 500 mg,Type 2 Diabetes,1 tablet,2 times/day,After Food,30 days,Stomach upset
+M004,Amlodipine 5 mg,Hypertension,1 tablet,Once/day,After Food,30 days,Dizziness
+M005,Cetirizine 10 mg,Allergy,1 tablet,Once/day,After Food,5 days,Drowsiness
+M006,Omeprazole 20 mg,Gastritis,1 capsule,Once/day,Before Food,14 days,Headache
+M007,Ibuprofen 400 mg,Migraine,1 tablet,2 times/day,After Food,5 days,Stomach irritation
+M008,Azithromycin 500 mg,Pneumonia,1 tablet,Once/day,After Food,3 days,Nausea
+M009,Salbutamol Inhaler,Asthma,2 puffs,As Needed,N/A,As prescribed,Tremors
+M010,Iron Folic Acid,Iron Deficiency Anemia,1 tablet,Once/day,After Food,60 days,Constipation
