@@ -303,4 +303,3 @@ async def agent_query(
         message = message or "Sorry, I didn't understand that request."
 
     return AgentResponse(intent=intent, entities=entities, message=message, result=result)
-v
